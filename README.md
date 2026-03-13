@@ -3,7 +3,7 @@
 **Javascript | Typescript Developer**  
 GitHub: [Mateen26](https://github.com/mateen26)
 
-- 🌱 I’m currently learning **Nodejs**
+- 🌱 I’m currently learning **NestJs**
 - 💬 Ask me about **Javascript, Typescript**
 - 📫 How to reach me: **mateenrajput55@gmail.com**
 - 📄 Know about my experiences by [clicking here](https://mateenrajput.vercel.app/)
