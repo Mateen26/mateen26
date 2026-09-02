@@ -1,6 +1,6 @@
 # Hi 👋, I'm Mateen Rajput
 
-**Javascript | Typescript Developer**  
+**Fullstack Developer**  
 GitHub: [Mateen26](https://github.com/mateen26)
 
 - 🌱 I’m currently learning **NestJs**
