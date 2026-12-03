@@ -1,4 +1,4 @@
-# Hi 👋, I'm Mateen Rajput
+# Hi 👋, I'm Aawais rai
 
 **Fullstack Developer**  
 GitHub: [Mateen26](https://github.com/mateen26)
